@@ -1,0 +1,40 @@
+
+.event p{
+  margin-top: 9px;  
+  margin-bottom: 0px;
+}
+.url p{
+    margin-top: 0px;
+}
+.description-box{
+    
+    border-radius: 10px;
+    
+    padding: 10px;
+}
+.parent{
+    display: flex;
+    gap:0.4em;
+    border: 1px solid black;
+    border-radius: 10px;
+     border-color: #252F3B;
+}
+.image-container{
+    height: 50px;
+    width:50px;
+   
+    border-radius: 50px;
+    
+}
+.parent-image-container{
+    display: flex;
+    
+    align-items: center;
+}
+img {
+    background-color: white;
+    border-radius: 50px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}

@@ -1,0 +1,18 @@
+
+
+.summary{
+    display:flex;
+    flex-direction: row;
+    gap: 0.8rem ;
+    
+}
+.box{
+    max-width: 200px;
+    border:1px solid black;
+    border-radius: 10px;
+    border-color: #252F3B;
+    /* display: flex; */
+}
+.box div{
+    padding: 0.8rem;
+}
